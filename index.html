@@ -734,23 +734,47 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
  .pbox{padding:24px 20px}
 }
 </style>
+
+<style id="v41">
+.hero4 .pain{display:grid;gap:8px;margin:0 0 18px;max-width:640px}
+.hero4 .pain p{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:clamp(16px,1.7vw,19px);font-weight:600;line-height:1.5;color:var(--ink)}
+.hero4 .pain b{display:block;font-size:12.5px;color:var(--orange);font-weight:800;margin-bottom:2px}
+.hero4 .turn{font-size:clamp(20px,2.3vw,28px);font-weight:800;letter-spacing:-.6px;margin:4px 0 6px;color:var(--ink)}
+.hero4 .turn em{font-style:normal;color:var(--blue)}
+.hero4 h1{font-size:clamp(42px,6.4vw,84px)}
+.ebook{background:#F4F4F4;padding:64px 0}
+.ebx{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.ebx ul{list-style:none;margin:16px 0 22px}
+.ebx li{padding:7px 0 7px 26px;position:relative;font-size:15px}
+.ebx li::before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:900}
+.ebx .cover{display:flex;justify-content:center}
+.ebx .bk{width:220px;height:300px;border-radius:6px 12px 12px 6px;background:linear-gradient(160deg,#129DED,#0B5E96);color:#fff;padding:26px 22px;display:flex;flex-direction:column;box-shadow:14px 20px 34px rgba(11,94,150,.35);transform:rotate(-3deg)}
+.ebx .bk small{font-size:11px;opacity:.85}
+.ebx .bk b{font-size:30px;line-height:1.2;margin-top:18px;letter-spacing:-1px}
+.ebx .bk span{margin-top:auto;font-size:11px;opacity:.85}
+@media(max-width:900px){.hero4 .rev{display:block;line-height:1.5}.hero4 .rev b{display:block}.ebx{grid-template-columns:1fr}.ebx .cover{order:-1}.ebx .bk{width:170px;height:230px}.ebx .bk b{font-size:24px}.hero4 h1{font-size:44px}}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
  <a class="brand" href="#top"><img src="assets/center_lockup.png" alt="부동산플래닛 자산전략센터" style="height:26px"></a>
  <nav class="menu"><a href="#cases">사례</a><a href="#course">커리큘럼</a><a href="#reviews">후기</a><a href="#price">가격</a><a href="#coaching">1:1 코칭</a><a href="#faq">FAQ</a></nav>
- <a class="btn gold sm" href="#apply">교육 신청</a>
+ <a class="btn gold sm" href="#apply" data-ev="course_click">교육 신청</a>
 </div></header>
 
 <section class="hero4" id="top"><div class="wrap">
  <div>
   <div class="kicker"><img src="assets/center_lockup.png" alt="부동산플래닛 자산전략센터" style="height:16px">상업용 부동산 투자와 매각전략 4주 과정</div>
+  <div class="pain">
+   <p><b>건물을 가진 분</b>공실은 안 채워지고, 임차인은 깎아 달라 하고, 내놓은 건물은 안 팔립니다.</p>
+   <p><b>건물을 사려는 분</b>호가가 맞는지, 오를 건물인지 모른 채 계약서에 도장을 찍습니다.</p>
+  </div>
+  <p class="turn">저는 이 문제를 <em>숫자로</em> 풀었습니다.</p>
   <h1><span class="l1">매각 예정가 <em>500억</em> 사옥을</span><em class="o">560억</em>에 팔았습니다<span class="badge">+60억</span></h1>
   <p class="fn">STX그룹 본사 사옥 · 2015 · 매각가는 언론 보도 기준</p>
   <p class="sub"><b>공실 50% 건물을 임대료 한 푼 안 내리고 5%로.</b> 안 팔리던 빌딩을 <b>6개월 만에.</b><br>20년 동안 100여 개 빌딩에서 직접 한 일을, 건물 하나에 집중해 4주로 압축했습니다.</p>
-  <p class="quote">놀던 창고 한 칸이 몇 년 뒤<br>건물값을 억 단위로 바꿨습니다.</p>
-  <div class="ctas"><a class="btn gold" href="#apply">교육 신청</a><a class="btn line" href="https://forms.gle/zhRXi1NrAvXurkvd8" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a></div>
-  <div class="rev"><b>「타 강의에서 듣지 못하는 접근 방법과 사례」</b> 대학원 강의평가 99/100 · A+</div>
+  <div class="ctas"><a class="btn gold" href="#apply" data-ev="course_click">교육 신청</a><a class="btn line" href="https://forms.gle/zhRXi1NrAvXurkvd8" data-ev="coaching_click" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a></div>
+  <div class="rev"><b>「타 강의에서 듣지 못하는 접근 방법과 사례」</b> 부동산·건설·시행 현업 대학원생 강의평가 99/100 · A+</div>
  </div>
  <div class="photo">
   <img src="assets/suit_bust.png" alt="조훈희 박사">
@@ -767,7 +791,7 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
 
 <section class="sec" data-n="01" id="cases" style="background:#fff"><div class="wrap">
  <p class="eyebrow">사례</p>
- <h2>문제가 있던 건물을<br>이렇게 바꿨습니다</h2>
+ <h2>공실, 인하 요구, 안 팔리는 건물.<br>이렇게 풀었습니다</h2>
  <p class="lead">건물값은 호가와 감이 아니라 숫자가 정합니다. 흔한 해결책이 왜 손해로 끝나는지, 그리고 제가 현장에서 어떻게 풀었는지 그대로 보여 드립니다.</p>
  <div class="story">
   <div><b>문제</b>건물값을 호가와 감으로 정한다. 공실이 나면 급해진다.</div>
@@ -866,7 +890,7 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
      <li>시중 물건 검증법 · 수강생 네트워크</li>
      <li>교재 제공 · 오프라인 강의(온라인 다시보기 가능)</li>
     </ul>
-    <a class="btn gold" href="#apply">교육 신청</a>
+    <a class="btn gold" href="#apply" data-ev="course_click">교육 신청</a>
     <p class="fine">결제 페이지로 이동합니다 · 수강료는 <a href="#price" style="text-decoration:underline">가격 안내</a> 참조</p>
    </div>
   </aside>
@@ -912,25 +936,26 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
 
 <section class="sec" data-n="04" id="reviews" style="background:#fff"><div class="wrap">
  <p class="eyebrow">후기</p>
- <h2>실제 익명으로 받은 강의 평가입니다</h2>
+ <h2>부동산·건설·시행 현업자들이<br>익명으로 남긴 강의 평가입니다</h2>
+ <p class="lead">한양대 부동산융합대학원 수강생은 대부분 부동산·건설·시행·금융 현업 종사자입니다. 실무를 아는 사람들이 매긴 점수입니다.</p>
  <div class="rstats">
   <div><b>99 / 100 · A+</b><span>대학원 강의평가 최고 등급</span></div>
-  <div><b>약 1,000명 이상</b><span>2023~현재 강의평가 참여 원우</span></div>
+  <div><b>약 1,000명 이상</b><span>2023~현재 강의평가 참여 현업 원우</span></div>
  </div>
  <div class="best">
-  <div class="q">실제 사례에서 나오는 강의이므로 <mark>최고의 강의였음</mark>. <mark>타 강의에서 듣지 못하는 접근 방법과 사례</mark>를 제시해서 실무적으로 좋았음. 교수님 타 강의를 추가 수강 신청할 예정임.<span class="who">부동산투자사례분석 수강생</span></div>
+  <div class="q">실제 사례에서 나오는 강의이므로 <mark>최고의 강의였음</mark>. <mark>타 강의에서 듣지 못하는 접근 방법과 사례</mark>를 제시해서 실무적으로 좋았음. 교수님 타 강의를 추가 수강 신청할 예정임.<span class="who">현업 대학원생 · 부동산투자사례분석</span></div>
   <div class="q">만들어 주시는 교안 또한 <mark>저희 회사 신입직원 교육용 자료로 사용해도 될 정도</mark>로 실무에서 중요하게 강조하는 내용이 많이 담겨 있었습니다.<span class="who">현업 종사자 · 대학원 수강생</span></div>
-  <div class="q">교수님의 <mark>실전투자 노하우를 아낌없이 공유</mark>해 주셔서 흥미진진하게 매주 수업을 들었습니다. <mark>부동산 수익률 분석 방법</mark>이 특히 도움이 많이 되었습니다.<span class="who">부동산투자사례분석 수강생</span></div>
+  <div class="q">교수님의 <mark>실전투자 노하우를 아낌없이 공유</mark>해 주셔서 흥미진진하게 매주 수업을 들었습니다. <mark>부동산 수익률 분석 방법</mark>이 특히 도움이 많이 되었습니다.<span class="who">현업 대학원생 · 부동산투자사례분석</span></div>
  </div>
  <details class="more"><summary>후기 더 보기 (7)</summary>
   <div class="quotes">
-   <div class="q">최고의 강의. 매 학기 듣고 싶습니다. 고퀄의 지식 외에 삶의 태도도 배움.<span class="who">대학원 수강생</span></div>
-   <div class="q">실제 투자를 위해서 찾아봐야 하는 자료들을 하나하나 알려주셔서 정말 도움이 많이 되었습니다.<span class="who">대학원 수강생</span></div>
-   <div class="q">전반적으로 너무 좋은 수업이었습니다. 외부에서 듣기 힘든 수업입니다.<span class="who">대학원 수강생</span></div>
-   <div class="q">교수님 개인의 경험과 이론을 적절하게 배합하여 수업을 진행해 주시고, 몰입도 있는 강의로 유익한 시간을 보낼 수 있었음.<span class="who">대학원 수강생</span></div>
-   <div class="q">천리길도 한걸음부터라는 말이 있듯이 교수님의 명쾌한 강의를 들으면서 한걸음 한걸음씩 나아가는 방법을 배웠습니다.<span class="who">부동산투자실무</span></div>
-   <div class="q">부융원 최고의 수업! 또 듣고 싶습니다. 아주 알차고 재밌어요.<span class="who">부동산투자실무</span></div>
-   <div class="q">세무사 등 다양한 전문가를 수업 시간에 직접 초청해 모르는 부분을 알 수 있게 해 주셔서 좋았습니다.<span class="who">부동산투자실무</span></div>
+   <div class="q">최고의 강의. 매 학기 듣고 싶습니다. 고퀄의 지식 외에 삶의 태도도 배움.<span class="who">현업 대학원생</span></div>
+   <div class="q">실제 투자를 위해서 찾아봐야 하는 자료들을 하나하나 알려주셔서 정말 도움이 많이 되었습니다.<span class="who">현업 대학원생</span></div>
+   <div class="q">전반적으로 너무 좋은 수업이었습니다. 외부에서 듣기 힘든 수업입니다.<span class="who">현업 대학원생</span></div>
+   <div class="q">교수님 개인의 경험과 이론을 적절하게 배합하여 수업을 진행해 주시고, 몰입도 있는 강의로 유익한 시간을 보낼 수 있었음.<span class="who">현업 대학원생</span></div>
+   <div class="q">천리길도 한걸음부터라는 말이 있듯이 교수님의 명쾌한 강의를 들으면서 한걸음 한걸음씩 나아가는 방법을 배웠습니다.<span class="who">현업 대학원생 · 부동산투자실무</span></div>
+   <div class="q">부융원 최고의 수업! 또 듣고 싶습니다. 아주 알차고 재밌어요.<span class="who">현업 대학원생 · 부동산투자실무</span></div>
+   <div class="q">세무사 등 다양한 전문가를 수업 시간에 직접 초청해 모르는 부분을 알 수 있게 해 주셔서 좋았습니다.<span class="who">현업 대학원생 · 부동산투자실무</span></div>
   </div>
  </details>
 </div></section>
@@ -959,7 +984,7 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
     <li>교재 · 체크리스트 10가지 · 수강생 네트워크</li>
     <li>물건 추천·중개·대출·시공 수수료 없음</li>
    </ul>
-   <a class="btn gold" href="#apply">교육 신청</a>
+   <a class="btn gold" href="#apply" data-ev="course_click">교육 신청</a>
    <p class="fine">결제 페이지로 이동합니다 · 세금계산서·현금영수증 발행</p>
   </div>
   <div class="pbox">
@@ -973,7 +998,7 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
     <li>코칭(대면 또는 화상) — 분석 결과를 현실에 적용하는 솔루션</li>
     <li>전략 보고서 — 가격 범위·수익 개선 순서·매각 시나리오·90일 실행 계획</li>
    </ul>
-   <a class="btn line" href="https://forms.gle/zhRXi1NrAvXurkvd8" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a>
+   <a class="btn line" href="https://forms.gle/zhRXi1NrAvXurkvd8" data-ev="coaching_click" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a>
    <p class="fine">신청서의 메일이나 전화번호로 조훈희 박사가 직접 연락드립니다</p>
   </div>
  </div>
@@ -1001,7 +1026,7 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
     <div><div class="k">03 코칭</div><p>대면 또는 화상. 분석 결과를 현실에 적용할 수 있도록 쉽게 설명하고 솔루션을 드립니다.</p></div>
     <div><div class="k">04 전략 보고서</div><p>가격 범위·수익 개선 순서·매각 시나리오·90일 실행 계획을 보고서로 드립니다.</p></div>
    </div>
-   <div class="ctarow"><a class="btn gold" href="https://forms.gle/zhRXi1NrAvXurkvd8" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a><span>매월 선착순 4인 · 교육 수강생 1회 무료 · 50만원(VAT 별도) · 신청서의 연락처로 조훈희 박사가 직접 연락드립니다</span></div>
+   <div class="ctarow"><a class="btn gold" href="https://forms.gle/zhRXi1NrAvXurkvd8" data-ev="coaching_click" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a><span>매월 선착순 4인 · 교육 수강생 1회 무료 · 50만원(VAT 별도) · 신청서의 연락처로 조훈희 박사가 직접 연락드립니다</span></div>
   </div>
  </div>
 </div></section>
@@ -1077,8 +1102,8 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
  <h2 style="text-align:center">시작하세요</h2>
  <p class="lead">4주 과정 90만원 · 1:1 부동산 코칭 50만원 (VAT 별도) · 2027년 1월 말 개강 · 정원 12명</p>
  <div class="grid">
-  <a class="btn gold" href="#apply">교육 신청</a>
-  <a class="btn line" href="https://forms.gle/zhRXi1NrAvXurkvd8" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a>
+  <a class="btn gold" href="#apply" data-ev="course_click">교육 신청</a>
+  <a class="btn line" href="https://forms.gle/zhRXi1NrAvXurkvd8" data-ev="coaching_click" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a>
  </div>
  <p class="dnote" style="margin-top:22px;text-align:center">문의: contact@twohp.co.kr · 신청서에는 개인정보 수집·이용 동의(필수)와 교육·행사 안내 수신 동의(선택)가 들어갑니다.</p>
 </div></section>
@@ -1090,8 +1115,8 @@ mark{background:linear-gradient(transparent 35%,#FFE86A 35%,#FFE86A 92%,transpar
 </div></footer>
 
 <div class="bar">
- <a class="btn gold" href="#apply">교육 신청</a>
- <a class="btn line dark" href="https://forms.gle/zhRXi1NrAvXurkvd8" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a>
+ <a class="btn gold" href="#apply" data-ev="course_click">교육 신청</a>
+ <a class="btn line dark" href="https://forms.gle/zhRXi1NrAvXurkvd8" data-ev="coaching_click" target="_blank" rel="noopener">1:1 부동산 코칭 신청</a>
 </div>
 </body>
 </html>
